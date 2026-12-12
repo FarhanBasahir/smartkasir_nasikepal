@@ -212,7 +212,7 @@ class ThermalReceiptHelper {
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
           title: const Row(
             children: [
-              Icon(Icons.print_outlined, color: Color(0xFF1E3A8A)),
+              Icon(Icons.print_outlined, color: Color(0xFFEA580C)),
               SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -220,7 +220,7 @@ class ThermalReceiptHelper {
                   style: TextStyle(
                     fontSize: 15,
                     fontWeight: FontWeight.bold,
-                    color: Color(0xFF1E3A8A),
+                    color: Color(0xFFEA580C),
                   ),
                 ),
               ),
@@ -280,7 +280,7 @@ class ThermalReceiptHelper {
                     content: Text(
                       'Teks struk thermal berhasil disalin ke Clipboard!',
                     ),
-                    backgroundColor: Color(0xFF1E3A8A),
+                    backgroundColor: Color(0xFFEA580C),
                   ),
                 );
               },
@@ -305,7 +305,7 @@ class ThermalReceiptHelper {
             // Tombol Cetak Thermal Bluetooth ESC/POS
             ElevatedButton.icon(
               style: ElevatedButton.styleFrom(
-                backgroundColor: const Color(0xFF1E3A8A),
+                backgroundColor: const Color(0xFFEA580C),
                 foregroundColor: Colors.white,
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
               ),
@@ -349,7 +349,7 @@ class ThermalReceiptHelper {
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
           title: const Row(
             children: [
-              Icon(Icons.table_view, color: Color(0xFF1E3A8A)),
+              Icon(Icons.table_view, color: Color(0xFFEA580C)),
               SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -357,7 +357,7 @@ class ThermalReceiptHelper {
                   style: TextStyle(
                     fontSize: 15,
                     fontWeight: FontWeight.bold,
-                    color: Color(0xFF1E3A8A),
+                    color: Color(0xFFEA580C),
                   ),
                 ),
               ),
@@ -416,7 +416,7 @@ class ThermalReceiptHelper {
             ),
             ElevatedButton.icon(
               style: ElevatedButton.styleFrom(
-                backgroundColor: const Color(0xFF1E3A8A),
+                backgroundColor: const Color(0xFFEA580C),
                 foregroundColor: Colors.white,
               ),
               icon: const Icon(Icons.copy, size: 16),
@@ -430,7 +430,7 @@ class ThermalReceiptHelper {
                     content: Text(
                       'Data CSV berhasil disalin! Tempelkan langsung di Microsoft Excel / Sheets.',
                     ),
-                    backgroundColor: Color(0xFF1E3A8A),
+                    backgroundColor: Color(0xFFEA580C),
                   ),
                 );
               },

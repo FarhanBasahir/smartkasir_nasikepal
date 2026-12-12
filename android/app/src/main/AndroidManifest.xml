@@ -6,7 +6,7 @@
     <uses-permission android:name="android.permission.CAMERA" />
 
     <application
-        android:label="smartkasir_app"
+        android:label="Smart Kasir Nasi Kepal"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

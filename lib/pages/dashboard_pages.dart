@@ -2,6 +2,7 @@
 import 'package:flutter/material.dart';
 // Mengimpor format mata uang
 import 'package:intl/intl.dart';
+
 // Mengimpor model data, database helper, dan formulir produk
 import '../models/produk.dart';
 import '../helpers/database_helper.dart';
@@ -20,7 +21,13 @@ class DashboardPage extends StatefulWidget {
 class _DashboardPageState extends State<DashboardPage> {
   // Indeks kategori aktif terpilih
   int _kategoriTerpilih = 0;
-  final List<String> _kategoriList = ['Semua', 'Makanan', 'Minuman', 'Snack', 'Dessert'];
+  final List<String> _kategoriList = [
+    'Semua',
+    'Makanan',
+    'Minuman',
+    'Snack',
+    'Dessert',
+  ];
 
   // Variabel penampung hasil asinkron basis data SQLite
   late Future<List<Produk>> _produkFuture;
@@ -164,7 +171,9 @@ class _DashboardPageState extends State<DashboardPage> {
         ),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withValues(alpha: 0.08), // Elevasi bayangan lebih tegas
+            color: Colors.black.withValues(
+              alpha: 0.08,
+            ), // Elevasi bayangan lebih tegas
             blurRadius: 8,
             spreadRadius: 1,
             offset: const Offset(0, 3),
@@ -232,7 +241,7 @@ class _DashboardPageState extends State<DashboardPage> {
                 Text(
                   _formatRupiah(item.hargaJual),
                   style: const TextStyle(
-                    color: Color(0xFF1E3A8A),
+                    color: Color(0xFFEA580C),
                     fontWeight: FontWeight.bold,
                     fontSize: 13,
                   ),
@@ -258,7 +267,7 @@ class _DashboardPageState extends State<DashboardPage> {
                   icon: const Icon(
                     Icons.edit_outlined,
                     size: 18,
-                    color: Color(0xFF1E3A8A),
+                    color: Color(0xFFEA580C),
                   ),
                   tooltip: 'Edit Produk',
                   padding: const EdgeInsets.all(4),
@@ -291,7 +300,7 @@ class _DashboardPageState extends State<DashboardPage> {
                   icon: const Icon(
                     Icons.add_shopping_cart,
                     size: 18,
-                    color: Color(0xFF1E3A8A),
+                    color: Color(0xFFEA580C),
                   ),
                   tooltip: 'Tambah ke Kasir',
                   padding: const EdgeInsets.all(4),
@@ -318,14 +327,14 @@ class _DashboardPageState extends State<DashboardPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFF8FAFC),
+      backgroundColor: Colors.white,
       appBar: AppBar(
         title: const Row(
           children: [
-            Icon(Icons.point_of_sale, color: Color(0xFFFBBF24)),
+            Icon(Icons.rice_bowl_rounded, color: Colors.white),
             SizedBox(width: 8),
             Text(
-              'SmartKasir',
+              'Nasi Kepal',
               style: TextStyle(
                 fontWeight: FontWeight.bold,
                 color: Colors.white,
@@ -333,7 +342,7 @@ class _DashboardPageState extends State<DashboardPage> {
             ),
           ],
         ),
-        backgroundColor: const Color(0xFF1E3A8A),
+        backgroundColor: const Color(0xFFEA580C),
         actions: [
           IconButton(
             icon: const Icon(Icons.add_circle_outline, color: Colors.white),
@@ -483,7 +492,7 @@ class _DashboardPageState extends State<DashboardPage> {
               },
               decoration: InputDecoration(
                 hintText: 'Cari nama produk kasir ...',
-                prefixIcon: const Icon(Icons.search, color: Color(0xFF1E3A8A)),
+                prefixIcon: const Icon(Icons.search, color: Color(0xFFEA580C)),
                 suffixIcon: _keywordPencarian.isNotEmpty
                     ? IconButton(
                         icon: const Icon(Icons.clear, size: 18),
@@ -526,11 +535,13 @@ class _DashboardPageState extends State<DashboardPage> {
                   child: ChoiceChip(
                     label: Text(_kategoriList[index]),
                     selected: isSelected,
-                    selectedColor: const Color(0xFF1E3A8A),
+                    selectedColor: const Color(0xFFEA580C),
                     backgroundColor: Colors.white,
                     labelStyle: TextStyle(
                       color: isSelected ? Colors.white : Colors.black87,
-                      fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
+                      fontWeight: isSelected
+                          ? FontWeight.bold
+                          : FontWeight.normal,
                       fontSize: 12,
                     ),
                     onSelected: (selected) {
@@ -596,7 +607,7 @@ class _DashboardPageState extends State<DashboardPage> {
                           const SizedBox(height: 16),
                           ElevatedButton.icon(
                             style: ElevatedButton.styleFrom(
-                              backgroundColor: const Color(0xFF1E3A8A),
+                              backgroundColor: const Color(0xFFEA580C),
                               foregroundColor: Colors.white,
                               shape: RoundedRectangleBorder(
                                 borderRadius: BorderRadius.circular(10),
@@ -619,7 +630,8 @@ class _DashboardPageState extends State<DashboardPage> {
                   padding: const EdgeInsets.fromLTRB(16, 0, 16, 80),
                   gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
                     crossAxisCount: 2,
-                    mainAxisExtent: 220, // Kunci tinggi kartu tetap (misal: 215 - 225 px)
+                    mainAxisExtent:
+                        220, // Kunci tinggi kartu tetap (misal: 215 - 225 px)
                     crossAxisSpacing: 12,
                     mainAxisSpacing: 12,
                   ),
@@ -641,7 +653,7 @@ class _DashboardPageState extends State<DashboardPage> {
           );
           if (refresh == true) _muatDataProduk();
         },
-        backgroundColor: const Color(0xFF1E3A8A),
+        backgroundColor: const Color(0xFFEA580C),
         foregroundColor: Colors.white,
         icon: const Icon(Icons.add),
         label: const Text('Tambah Produk'),

@@ -92,7 +92,7 @@ class _FormProdukPageState extends State<FormProdukPage> {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
           content: Text('Foto produk berhasil diambil dan dikompresi!'),
-          backgroundColor: Color(0xFF1E3A8A),
+          backgroundColor: Color(0xFFEA580C),
           behavior: SnackBarBehavior.floating,
         ),
       );
@@ -163,7 +163,7 @@ class _FormProdukPageState extends State<FormProdukPage> {
                 ? 'Data produk "${produkData.nama}" berhasil diperbarui!'
                 : 'Produk "${produkData.nama}" berhasil disimpan ke SQLite!',
           ),
-          backgroundColor: const Color(0xFF1E3A8A),
+          backgroundColor: const Color(0xFFEA580C),
           behavior: SnackBarBehavior.floating,
         ),
       );
@@ -188,7 +188,7 @@ class _FormProdukPageState extends State<FormProdukPage> {
       backgroundColor: const Color(0xFFF8FAFC),
       appBar: AppBar(
         title: Text(_isEditMode ? 'Edit Data Produk' : 'Tambah Produk Baru'),
-        backgroundColor: const Color(0xFF1E3A8A),
+        backgroundColor: const Color(0xFFEA580C),
         foregroundColor: Colors.white,
         elevation: 0,
       ),
@@ -211,7 +211,7 @@ class _FormProdukPageState extends State<FormProdukPage> {
                   children: [
                     Icon(
                       _isEditMode ? Icons.edit_note : Icons.playlist_add_check,
-                      color: const Color(0xFF1E3A8A),
+                      color: const Color(0xFFEA580C),
                     ),
                     const SizedBox(width: 10),
                     Expanded(
@@ -221,7 +221,7 @@ class _FormProdukPageState extends State<FormProdukPage> {
                             : 'Pastikan harga jual kasir lebih besar dari harga beli modal toko.',
                         style: const TextStyle(
                           fontSize: 13,
-                          color: Color(0xFF1E3A8A),
+                          color: Color(0xFFEA580C),
                           fontWeight: FontWeight.w500,
                         ),
                       ),
@@ -247,7 +247,7 @@ class _FormProdukPageState extends State<FormProdukPage> {
                         Icon(
                           Icons.camera_alt_outlined,
                           size: 18,
-                          color: Color(0xFF1E3A8A),
+                          color: Color(0xFFEA580C),
                         ),
                         SizedBox(width: 8),
                         Text(
@@ -255,7 +255,7 @@ class _FormProdukPageState extends State<FormProdukPage> {
                           style: TextStyle(
                             fontWeight: FontWeight.bold,
                             fontSize: 13,
-                            color: Color(0xFF1E3A8A),
+                            color: Color(0xFFEA580C),
                           ),
                         ),
                       ],
@@ -280,8 +280,8 @@ class _FormProdukPageState extends State<FormProdukPage> {
                               style: TextStyle(fontSize: 12),
                             ),
                             style: OutlinedButton.styleFrom(
-                              foregroundColor: const Color(0xFF1E3A8A),
-                              side: const BorderSide(color: Color(0xFF1E3A8A)),
+                              foregroundColor: const Color(0xFFEA580C),
+                              side: const BorderSide(color: Color(0xFFEA580C)),
                             ),
                             onPressed: () => _ambilFotoProduk(ImageSource.camera),
                           ),
@@ -298,7 +298,7 @@ class _FormProdukPageState extends State<FormProdukPage> {
                               style: TextStyle(fontSize: 12),
                             ),
                             style: ElevatedButton.styleFrom(
-                              backgroundColor: const Color(0xFF1E3A8A),
+                              backgroundColor: const Color(0xFFEA580C),
                               foregroundColor: Colors.white,
                             ),
                             onPressed: () =>
@@ -477,7 +477,7 @@ class _FormProdukPageState extends State<FormProdukPage> {
                 child: ElevatedButton.icon(
                   onPressed: _sedangMenyimpan ? null : _simpanKeDatabase,
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: const Color(0xFF1E3A8A),
+                    backgroundColor: const Color(0xFFEA580C),
                     foregroundColor: Colors.white,
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(12),

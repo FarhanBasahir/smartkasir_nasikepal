@@ -116,7 +116,7 @@ class _FormKaryawanPageState extends State<FormKaryawanPage> {
           _isEditMode ? 'Edit Data Karyawan' : 'Tambah Staf Kasir Baru',
           style: const TextStyle(fontWeight: FontWeight.bold, color: Colors.white),
         ),
-        backgroundColor: const Color(0xFF1E3A8A),
+        backgroundColor: const Color(0xFFEA580C),
         iconTheme: const IconThemeData(color: Colors.white),
       ),
       body: SingleChildScrollView(
@@ -130,18 +130,18 @@ class _FormKaryawanPageState extends State<FormKaryawanPage> {
               Container(
                 padding: const EdgeInsets.all(14),
                 decoration: BoxDecoration(
-                  color: Colors.blue.shade50,
+                  color: Colors.orange.shade50,
                   borderRadius: BorderRadius.circular(12),
-                  border: Border.all(color: Colors.blue.shade200),
+                  border: Border.all(color: Colors.orange.shade200),
                 ),
                 child: Row(
                   children: [
-                    Icon(Icons.badge_outlined, color: Colors.blue.shade800, size: 28),
+                    Icon(Icons.badge_outlined, color: Colors.orange.shade800, size: 28),
                     const SizedBox(width: 12),
                     Expanded(
                       child: Text(
                         'Setiap staf kasir memiliki PIN 4 digit untuk login shift penjualan.',
-                        style: TextStyle(color: Colors.blue.shade900, fontSize: 12),
+                        style: TextStyle(color: Colors.orange.shade900, fontSize: 12),
                       ),
                     ),
                   ],
@@ -219,7 +219,7 @@ class _FormKaryawanPageState extends State<FormKaryawanPage> {
               ElevatedButton.icon(
                 onPressed: _sedangMenyimpan ? null : _simpanKaryawan,
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: const Color(0xFF1E3A8A),
+                  backgroundColor: const Color(0xFFEA580C),
                   foregroundColor: Colors.white,
                   padding: const EdgeInsets.symmetric(vertical: 16),
                   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),

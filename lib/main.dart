@@ -15,18 +15,19 @@ class SmartKasirApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'SmartKasir',
+      title: 'Smart Kasir Nasi Kepal',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
         colorScheme: ColorScheme.fromSeed(
-          seedColor: Colors.teal, // Otomatis menghasilkan palet turunan selaras
+          seedColor: const Color(0xFFEA580C), // Orange hangat branding Nasi Kepal
           brightness: Brightness.light,
         ),
+        scaffoldBackgroundColor: Colors.white,
         appBarTheme: const AppBarTheme(
           centerTitle: true,
           elevation: 2,
-          backgroundColor: Color(0xFF1E3A8A),
+          backgroundColor: Color(0xFFEA580C), // Orange utama
           foregroundColor: Colors.white,
         ),
       ),

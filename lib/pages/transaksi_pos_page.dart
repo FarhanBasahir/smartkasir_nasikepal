@@ -218,12 +218,12 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                     children: [
                       CircleAvatar(
                         radius: 16,
-                        backgroundColor: const Color(0xFF1E3A8A)
+                        backgroundColor: const Color(0xFFEA580C)
                             .withValues(alpha: 0.1),
                         child: const Icon(
                           Icons.badge_outlined,
                           size: 18,
-                          color: Color(0xFF1E3A8A),
+                          color: Color(0xFFEA580C),
                         ),
                       ),
                       const SizedBox(width: 8),
@@ -243,7 +243,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                               style: const TextStyle(
                                 fontSize: 13,
                                 fontWeight: FontWeight.bold,
-                                color: Color(0xFF1E3A8A),
+                                color: Color(0xFFEA580C),
                               ),
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
@@ -339,7 +339,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                 prefixIcon: const Icon(
                   Icons.search,
                   size: 20,
-                  color: Color(0xFF1E3A8A),
+                  color: Color(0xFFEA580C),
                 ),
                 suffixIcon: _keywordPencarian.isNotEmpty
                     ? IconButton(
@@ -388,7 +388,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                   child: ChoiceChip(
                     label: Text(_kategoriList[index]),
                     selected: isSelected,
-                    selectedColor: const Color(0xFF1E3A8A),
+                    selectedColor: const Color(0xFFEA580C),
                     backgroundColor: Colors.white,
                     labelStyle: TextStyle(
                       color: isSelected ? Colors.white : Colors.black87,
@@ -454,7 +454,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                         borderRadius: BorderRadius.circular(12),
                         side: BorderSide(
                           color: inCartQty > 0
-                              ? const Color(0xFF1E3A8A)
+                              ? const Color(0xFFEA580C)
                               : Colors.transparent,
                           width: inCartQty > 0 ? 1.5 : 0,
                         ),
@@ -478,14 +478,14 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                                       vertical: 2,
                                     ),
                                     decoration: BoxDecoration(
-                                      color: Colors.blue.shade50,
+                                      color: Colors.orange.shade50,
                                       borderRadius: BorderRadius.circular(4),
                                     ),
                                     child: Text(
                                       p.kategori,
                                       style: TextStyle(
                                         fontSize: 10,
-                                        color: Colors.blue.shade900,
+                                        color: Colors.orange.shade900,
                                         fontWeight: FontWeight.bold,
                                       ),
                                     ),
@@ -494,7 +494,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                                   if (inCartQty > 0)
                                     CircleAvatar(
                                       radius: 11,
-                                      backgroundColor: const Color(0xFF1E3A8A),
+                                      backgroundColor: const Color(0xFFEA580C),
                                       child: Text(
                                         '$inCartQty',
                                         style: const TextStyle(
@@ -532,7 +532,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                               Text(
                                 _currency.format(p.hargaJual),
                                 style: const TextStyle(
-                                  color: Color(0xFF1E3A8A),
+                                  color: Color(0xFFEA580C),
                                   fontWeight: FontWeight.bold,
                                   fontSize: 13,
                                 ),
@@ -650,7 +650,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                           style: const TextStyle(
                             fontSize: 18,
                             fontWeight: FontWeight.bold,
-                            color: Color(0xFF1E3A8A),
+                            color: Color(0xFFEA580C),
                           ),
                         ),
                       ],
@@ -659,7 +659,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                   // Tombol Buka Lembar Keranjang Belanja
                   ElevatedButton.icon(
                     style: ElevatedButton.styleFrom(
-                      backgroundColor: const Color(0xFF1E3A8A),
+                      backgroundColor: const Color(0xFFEA580C),
                       foregroundColor: Colors.white,
                       padding: const EdgeInsets.symmetric(
                         horizontal: 18,
@@ -717,7 +717,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                           children: [
                             const Icon(
                               Icons.shopping_cart_outlined,
-                              color: Color(0xFF1E3A8A),
+                              color: Color(0xFFEA580C),
                             ),
                             const SizedBox(width: 8),
                             Text(
@@ -774,7 +774,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                                         _currency.format(item.subtotal),
                                         style: const TextStyle(
                                           fontWeight: FontWeight.bold,
-                                          color: Color(0xFF1E3A8A),
+                                          color: Color(0xFFEA580C),
                                           fontSize: 12,
                                         ),
                                       ),
@@ -810,7 +810,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                                         Icons.add_circle_outline,
                                         color: isMaxStock
                                             ? Colors.grey.shade400
-                                            : const Color(0xFF1E3A8A),
+                                            : const Color(0xFFEA580C),
                                       ),
                                       tooltip: isMaxStock
                                           ? 'Batas stok maksimal (${item.produk.stok})'
@@ -903,7 +903,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                           style: const TextStyle(
                             fontSize: 18,
                             fontWeight: FontWeight.bold,
-                            color: Color(0xFF1E3A8A),
+                            color: Color(0xFFEA580C),
                           ),
                         ),
                       ],
@@ -916,7 +916,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                       height: 48,
                       child: ElevatedButton(
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: const Color(0xFF1E3A8A),
+                          backgroundColor: const Color(0xFFEA580C),
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(10),
                           ),
@@ -979,7 +979,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                       width: double.infinity,
                       padding: const EdgeInsets.all(12),
                       decoration: BoxDecoration(
-                        color: const Color(0xFF1E3A8A).withValues(alpha: 0.08),
+                        color: const Color(0xFFEA580C).withValues(alpha: 0.08),
                         borderRadius: BorderRadius.circular(8),
                       ),
                       child: Column(
@@ -994,7 +994,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                             style: const TextStyle(
                               fontSize: 22,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xFF1E3A8A),
+                              color: Color(0xFFEA580C),
                             ),
                           ),
                           Text(
@@ -1033,7 +1033,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                                 ),
                               ),
                               selected: isSel,
-                              selectedColor: const Color(0xFF1E3A8A),
+                              selectedColor: const Color(0xFFEA580C),
                               onSelected: (val) {
                                 if (val) {
                                   setDialogState(() {
@@ -1148,7 +1148,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                 ElevatedButton(
                   style: ElevatedButton.styleFrom(
                     backgroundColor: isLunas
-                        ? const Color(0xFF1E3A8A)
+                        ? const Color(0xFFEA580C)
                         : Colors.grey,
                   ),
                   onPressed: !isLunas
@@ -1313,8 +1313,8 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
                 icon: const Icon(Icons.print_outlined, size: 18),
                 label: const Text('Struk Thermal 58mm'),
                 style: OutlinedButton.styleFrom(
-                  foregroundColor: const Color(0xFF1E3A8A),
-                  side: const BorderSide(color: Color(0xFF1E3A8A)),
+                  foregroundColor: const Color(0xFFEA580C),
+                  side: const BorderSide(color: Color(0xFFEA580C)),
                 ),
                 onPressed: () {
                   ThermalReceiptHelper.showThermalPreviewDialog(
@@ -1340,7 +1340,7 @@ class _TransaksiPosPageState extends State<TransaksiPosPage> {
               ),
               ElevatedButton(
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: const Color(0xFF1E3A8A),
+                  backgroundColor: const Color(0xFFEA580C),
                 ),
                 onPressed: () {
                   Navigator.pop(ctx);

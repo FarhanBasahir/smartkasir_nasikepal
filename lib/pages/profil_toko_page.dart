@@ -55,10 +55,10 @@ class _ProfilTokoPageState extends State<ProfilTokoPage> {
     final prefs = await SharedPreferences.getInstance();
     if (mounted) {
       setState(() {
-        _namaTokoController.text = prefs.getString('nama_toko') ?? 'SmartKasir Poliban';
+        _namaTokoController.text = prefs.getString('nama_toko') ?? 'Nasi Kepal';
         _alamatController.text = prefs.getString('alamat_toko') ?? 'Jl. Brigjend H. Hasan Basry, Banjarmasin';
         _noWaController.text = prefs.getString('no_wa') ?? '081234567890';
-        _igTokoController.text = prefs.getString('ig_toko') ?? '@smartkasir_poliban';
+        _igTokoController.text = prefs.getString('ig_toko') ?? '@nasikepal.id';
         _footerController.text = prefs.getString('footer_struk') ?? 'Terima Kasih Atas Kunjungan Anda! Barang yang sudah dibeli tidak dapat ditukar.';
         _activeCashierName = prefs.getString('active_cashier_name') ?? 'Belum Ditentukan';
       });
@@ -103,7 +103,7 @@ class _ProfilTokoPageState extends State<ProfilTokoPage> {
       backgroundColor: const Color(0xFFF8FAFC),
       appBar: AppBar(
         title: const Text('Profil & Pengaturan Toko', style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white)),
-        backgroundColor: const Color(0xFF1E3A8A),
+        backgroundColor: const Color(0xFFEA580C),
         iconTheme: const IconThemeData(color: Colors.white),
       ),
       body: SingleChildScrollView(
@@ -126,7 +126,7 @@ class _ProfilTokoPageState extends State<ProfilTokoPage> {
                 children: [
                   const CircleAvatar(
                     radius: 24,
-                    backgroundColor: Color(0xFF1E3A8A),
+                    backgroundColor: Color(0xFFEA580C),
                     child: Icon(Icons.storefront, color: Colors.white, size: 26),
                   ),
                   const SizedBox(width: 14),
@@ -189,7 +189,7 @@ class _ProfilTokoPageState extends State<ProfilTokoPage> {
             const SizedBox(height: 20),
 
             // FORM IDENTITAS USAHA (SHAREDPREFERENCES)
-            const Text('IDENTITAS USAHA & STRUK KASIR', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 13, color: Color(0xFF1E3A8A))),
+            const Text('IDENTITAS USAHA & STRUK KASIR', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 13, color: Color(0xFFEA580C))),
             const SizedBox(height: 12),
 
             // 1. NAMA TOKO
@@ -266,7 +266,7 @@ class _ProfilTokoPageState extends State<ProfilTokoPage> {
             ElevatedButton.icon(
               onPressed: _sedangMenyimpan ? null : _simpanProfilToko,
               style: ElevatedButton.styleFrom(
-                backgroundColor: const Color(0xFF1E3A8A),
+                backgroundColor: const Color(0xFFEA580C),
                 foregroundColor: Colors.white,
                 padding: const EdgeInsets.symmetric(vertical: 16),
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),

@@ -58,7 +58,7 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
           title: Row(
             children: [
-              const Icon(Icons.receipt_long, color: Color(0xFF1E3A8A)),
+              const Icon(Icons.receipt_long, color: Color(0xFFEA580C)),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -156,7 +156,7 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
                       _currency.format(trx.totalBelanja),
                       style: const TextStyle(
                         fontWeight: FontWeight.bold,
-                        color: Color(0xFF1E3A8A),
+                        color: Color(0xFFEA580C),
                         fontSize: 15,
                       ),
                     ),
@@ -199,8 +199,8 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
               icon: const Icon(Icons.print_outlined, size: 16),
               label: const Text('Struk Thermal 58mm'),
               style: OutlinedButton.styleFrom(
-                foregroundColor: const Color(0xFF1E3A8A),
-                side: const BorderSide(color: Color(0xFF1E3A8A)),
+                foregroundColor: const Color(0xFFEA580C),
+                side: const BorderSide(color: Color(0xFFEA580C)),
               ),
               onPressed: () {
                 Navigator.pop(ctx);
@@ -213,7 +213,7 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
             ),
             ElevatedButton.icon(
               style: ElevatedButton.styleFrom(
-                backgroundColor: const Color(0xFF1E3A8A),
+                backgroundColor: const Color(0xFFEA580C),
                 foregroundColor: Colors.white,
               ),
               icon: const Icon(Icons.print, size: 16),
@@ -305,7 +305,7 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(16),
                     ),
-                    color: const Color(0xFF1E3A8A),
+                    color: const Color(0xFFEA580C),
                     child: Padding(
                       padding: const EdgeInsets.all(18),
                       child: Column(
@@ -429,14 +429,14 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
                 children: [
                   const Row(
                     children: [
-                      Icon(Icons.trending_up, color: Color(0xFF1E3A8A), size: 20),
+                      Icon(Icons.trending_up, color: Color(0xFFEA580C), size: 20),
                       SizedBox(width: 6),
                       Text(
                         'Analitik Top Produk Terlaris',
                         style: TextStyle(
                           fontSize: 15,
                           fontWeight: FontWeight.bold,
-                          color: Color(0xFF1E3A8A),
+                          color: Color(0xFFEA580C),
                         ),
                       ),
                     ],
@@ -449,11 +449,11 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
                         fontWeight: FontWeight.bold,
                         color: _filterTopHariIni
                             ? Colors.white
-                            : const Color(0xFF1E3A8A),
+                            : const Color(0xFFEA580C),
                       ),
                     ),
                     selected: _filterTopHariIni,
-                    selectedColor: const Color(0xFF1E3A8A),
+                    selectedColor: const Color(0xFFEA580C),
                     backgroundColor: Colors.white,
                     visualDensity: VisualDensity.compact,
                     onSelected: (val) {
@@ -518,7 +518,7 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
                                   radius: 13,
                                   backgroundColor: i == 0
                                       ? const Color(0xFFFBBF24)
-                                      : const Color(0xFF1E3A8A)
+                                      : const Color(0xFFEA580C)
                                           .withValues(alpha: 0.1),
                                   child: Text(
                                     '#${i + 1}',
@@ -527,7 +527,7 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
                                       fontWeight: FontWeight.bold,
                                       color: i == 0
                                           ? const Color(0xFF0F172A)
-                                          : const Color(0xFF1E3A8A),
+                                          : const Color(0xFFEA580C),
                                     ),
                                   ),
                                 ),
@@ -559,7 +559,7 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
                                   style: const TextStyle(
                                     fontSize: 12.5,
                                     fontWeight: FontWeight.bold,
-                                    color: Color(0xFF1E3A8A),
+                                    color: Color(0xFFEA580C),
                                   ),
                                 ),
                               ],
@@ -579,7 +579,7 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
                 style: TextStyle(
                   fontSize: 16,
                   fontWeight: FontWeight.bold,
-                  color: Color(0xFF1E3A8A),
+                  color: Color(0xFFEA580C),
                 ),
               ),
               const SizedBox(height: 10),
@@ -645,10 +645,10 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
                           ),
                           leading: CircleAvatar(
                             backgroundColor:
-                                const Color(0xFF1E3A8A).withValues(alpha: 0.1),
+                                const Color(0xFFEA580C).withValues(alpha: 0.1),
                             child: const Icon(
                               Icons.point_of_sale,
-                              color: Color(0xFF1E3A8A),
+                              color: Color(0xFFEA580C),
                             ),
                           ),
                           title: Row(
@@ -673,7 +673,7 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
                                 decoration: BoxDecoration(
                                   color: trx.metodePembayaran == 'TUNAI'
                                       ? Colors.green.shade50
-                                      : Colors.blue.shade50,
+                                      : Colors.orange.shade50,
                                   borderRadius: BorderRadius.circular(4),
                                 ),
                                 child: Text(
@@ -683,7 +683,7 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
                                     fontWeight: FontWeight.bold,
                                     color: trx.metodePembayaran == 'TUNAI'
                                         ? Colors.green.shade800
-                                        : Colors.blue.shade800,
+                                        : Colors.orange.shade800,
                                   ),
                                 ),
                               ),
@@ -717,13 +717,13 @@ class _RiwayatTransaksiPageState extends State<RiwayatTransaksiPage> {
                                 _currency.format(trx.totalBelanja),
                                 style: const TextStyle(
                                   fontWeight: FontWeight.bold,
-                                  color: Color(0xFF1E3A8A),
+                                  color: Color(0xFFEA580C),
                                   fontSize: 13,
                                 ),
                               ),
                               const Text(
                                 'Lihat Detail >',
-                                style: TextStyle(fontSize: 10, color: Colors.blue),
+                                style: TextStyle(fontSize: 10, color: Colors.orange),
                               ),
                             ],
                           ),

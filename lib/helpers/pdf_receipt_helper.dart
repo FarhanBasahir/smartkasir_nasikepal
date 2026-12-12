@@ -19,12 +19,12 @@ class PdfReceiptHelper {
   static Future<Map<String, String>> _loadStoreProfile() async {
     final prefs = await SharedPreferences.getInstance();
     return {
-      'nama': prefs.getString('nama_toko') ?? 'SmartKasir Poliban',
+      'nama': prefs.getString('nama_toko') ?? 'Nasi Kepal',
       'alamat':
           prefs.getString('alamat_toko') ??
           'Jl. Brigjend H. Hasan Basry, Banjarmasin',
       'wa': prefs.getString('no_wa') ?? '081234567890',
-      'ig': prefs.getString('ig_toko') ?? '@smartkasir_poliban',
+      'ig': prefs.getString('ig_toko') ?? '@nasikepal.id',
       'footer':
           prefs.getString('footer_struk') ??
           'Terima Kasih Atas Kunjungan Anda!',
@@ -267,7 +267,7 @@ class PdfReceiptHelper {
           pw.Container(
             padding: const pw.EdgeInsets.all(12),
             decoration: pw.BoxDecoration(
-              color: PdfColors.blue50,
+              color: PdfColors.orange50,
               borderRadius: pw.BorderRadius.circular(6),
             ),
             child: pw.Row(

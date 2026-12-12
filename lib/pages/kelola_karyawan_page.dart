@@ -54,7 +54,7 @@ class _KelolaKaryawanPageState extends State<KelolaKaryawanPage> {
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
         content: Text('Kasir aktif giliran saat ini: "${staf.namaKaryawan}"'),
-        backgroundColor: Colors.blue.shade700,
+        backgroundColor: Colors.orange.shade700,
         behavior: SnackBarBehavior.floating,
       ),
     );
@@ -124,8 +124,8 @@ class _KelolaKaryawanPageState extends State<KelolaKaryawanPage> {
       bg = Colors.amber.shade100;
       fg = Colors.amber.shade900;
     } else if (peran == 'Admin') {
-      bg = Colors.blue.shade100;
-      fg = Colors.blue.shade900;
+      bg = Colors.orange.shade100;
+      fg = Colors.orange.shade900;
     } else {
       bg = Colors.green.shade100;
       fg = Colors.green.shade900;
@@ -144,7 +144,7 @@ class _KelolaKaryawanPageState extends State<KelolaKaryawanPage> {
       backgroundColor: const Color(0xFFF8FAFC),
       appBar: AppBar(
         title: const Text('Kelola Karyawan & Kasir', style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white)),
-        backgroundColor: const Color(0xFF1E3A8A),
+        backgroundColor: const Color(0xFFEA580C),
         iconTheme: const IconThemeData(color: Colors.white),
       ),
       body: Column(
@@ -155,14 +155,14 @@ class _KelolaKaryawanPageState extends State<KelolaKaryawanPage> {
             padding: const EdgeInsets.all(16),
             decoration: BoxDecoration(
               gradient: const LinearGradient(
-                colors: [Color(0xFF1E3A8A), Color(0xFF2563EB)],
+                colors: [Color(0xFFEA580C), Color(0xFF2563EB)],
                 begin: Alignment.topLeft,
                 end: Alignment.bottomRight,
               ),
               borderRadius: BorderRadius.circular(14),
               boxShadow: [
                 BoxShadow(
-                  color: Colors.blue.withValues(alpha: 0.15),
+                  color: Colors.orange.withValues(alpha: 0.15),
                   blurRadius: 8,
                   offset: const Offset(0, 3),
                 ),
@@ -238,7 +238,7 @@ class _KelolaKaryawanPageState extends State<KelolaKaryawanPage> {
                       child: ListTile(
                         contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
                         leading: CircleAvatar(
-                          backgroundColor: isActive ? const Color(0xFF1E3A8A) : Colors.grey.shade200,
+                          backgroundColor: isActive ? const Color(0xFFEA580C) : Colors.grey.shade200,
                           foregroundColor: isActive ? Colors.white : Colors.grey.shade700,
                           child: Text(
                             staf.namaKaryawan.isNotEmpty ? staf.namaKaryawan[0].toUpperCase() : '?',
@@ -270,7 +270,7 @@ class _KelolaKaryawanPageState extends State<KelolaKaryawanPage> {
                             ),
                             // Tombol Edit Staf
                             IconButton(
-                              icon: const Icon(Icons.edit_outlined, size: 18, color: Color(0xFF1E3A8A)),
+                              icon: const Icon(Icons.edit_outlined, size: 18, color: Color(0xFFEA580C)),
                               tooltip: 'Edit Data',
                               onPressed: () async {
                                 final refresh = await Navigator.push(
@@ -305,7 +305,7 @@ class _KelolaKaryawanPageState extends State<KelolaKaryawanPage> {
           );
           if (refresh == true) _muatData();
         },
-        backgroundColor: const Color(0xFF1E3A8A),
+        backgroundColor: const Color(0xFFEA580C),
         foregroundColor: Colors.white,
         icon: const Icon(Icons.person_add),
         label: const Text('Tambah Karyawan'),

@@ -74,8 +74,8 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
     // Komponen/Widget Scaffold: Layar penuh dengan latar belakang warna biru navy seragam kasir
     return Scaffold(
       backgroundColor: const Color(
-        0xFF1E3A8A,
-      ), // Deklarasi warna latar belakang: Biru Navy Elegan
+        0xFFEA580C,
+      ), // Deklarasi warna latar belakang: Orange Hangat
       // Komponen/Widget Center: Memposisikan seluruh komponen tepat di tengah layar secara vertikal & horizontal
       body: Center(
         // Komponen/Widget Column: Menyusun logo, judul, indikator putar, dan timer secara vertikal
@@ -84,7 +84,7 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
               MainAxisAlignment.center, // Perataan tengah vertikal
           children: [
             // =====================================================================
-            // BAGIAN 1: LOGO APLIKASI SMARTKASIR BERELEVASI
+            // BAGIAN 1: LOGO APLIKASI SMART KASIR NASI KEPAL BERELEVASI
             // =====================================================================
             // Komponen/Widget Container: Wadah lingkaran putih dengan bayangan elevasi
             Container(
@@ -95,20 +95,19 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
                 boxShadow: [
                   BoxShadow(
                     color: Colors.black.withValues(
-                      alpha: 0.2,
+                      alpha: 0.25,
                     ), // Bayangan hitam semi-transparan
                     blurRadius: 15,
                     offset: const Offset(0, 5),
                   ),
                 ],
               ),
-              // Komponen/Widget Icon: Ikon mesin kasir berukuran besar
-              child: const Icon(
-                Icons.point_of_sale_rounded,
-                size: 72,
-                color: Color(
-                  0xFF1E3A8A,
-                ), // Warna ikon serasi dengan warna tema (Biru Navy)
+              child: const SizedBox(
+                width: 72,
+                height: 72,
+                child: CustomPaint(
+                  painter: _NasiKepalLogoPainter(),
+                ),
               ),
             ),
             const SizedBox(height: 24), // Jarak pemisah vertikal 24 piksel
@@ -117,12 +116,12 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
             // =====================================================================
             // Komponen/Widget Text: Nama aplikasi dengan penataan huruf profesional
             const Text(
-              'SmartKasir',
+              'Smart Kasir Nasi Kepal',
               style: TextStyle(
-                fontSize: 26,
+                fontSize: 24,
                 fontWeight: FontWeight.bold,
                 color: Colors.white,
-                letterSpacing: 1.2, // Jarak renggang antar huruf modern
+                letterSpacing: 1.0, // Jarak renggang antar huruf modern
               ),
             ),
             const SizedBox(height: 6), // Jarak spasi 6 piksel
@@ -141,25 +140,79 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
               height: 28,
               // Komponen/Widget CircularProgressIndicator: Animasi putaran loading standar Material 3
               child: CircularProgressIndicator(
-                color: Colors.amber, // Warna indikator putar: Emas cerah
+                color: Color(0xFFD95D39), // Warna indikator putar: Terracotta hangat
                 strokeWidth: 3, // Ketebalan garis putaran 3 piksel
               ),
             ),
             const SizedBox(height: 14), // Jarak spasi 14 piksel
             // Komponen/Widget Text: Menampilkan status hitung mundur secara reaktif dari variabel _durasiDetik
             Text(
-              'Menyiapkan sistem SmartKasir ($_durasiDetik detik)...',
+              'Menyiapkan sistem Nasi Kepal ($_durasiDetik detik)...',
               style: const TextStyle(fontSize: 12, color: Colors.white70),
             ),
             const SizedBox(height: 40), // Jarak pemisah ke footer
-            // Komponen/Widget Text: Catatan modul versi praktikum
-            Text(
-              'Versi 1.0.0 — Modul Pertemuan 10',
-              style: TextStyle(fontSize: 11, color: Colors.blue.shade200),
+            // Komponen/Widget Text: Catatan versi aplikasi
+            const Text(
+              'Versi 1.0.0 — Smart Kasir Nasi Kepal',
+              style: TextStyle(fontSize: 11, color: Color(0xFFA7C4B5)),
             ),
           ],
         ),
       ),
     );
   }
+}
+
+/// CustomPainter untuk menggambar logo ikonik Nasi Kepal (Onigiri) dengan balutan nori
+class _NasiKepalLogoPainter extends CustomPainter {
+  const _NasiKepalLogoPainter();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final w = size.width;
+    final h = size.height;
+
+    // Bentuk dasar nasi kepal segitiga membulat
+    final ricePath = Path()
+      ..moveTo(w * 0.5, h * 0.08)
+      ..quadraticBezierTo(w * 0.65, h * 0.08, w * 0.88, h * 0.62)
+      ..quadraticBezierTo(w * 0.96, h * 0.84, w * 0.78, h * 0.88)
+      ..lineTo(w * 0.22, h * 0.88)
+      ..quadraticBezierTo(w * 0.04, h * 0.84, w * 0.12, h * 0.62)
+      ..quadraticBezierTo(w * 0.35, h * 0.08, w * 0.5, h * 0.08)
+      ..close();
+
+    final ricePaint = Paint()
+      ..color = Colors.white
+      ..style = PaintingStyle.fill;
+    final riceBorder = Paint()
+      ..color = const Color(0xFFD95D39)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 3.0;
+
+    canvas.drawPath(ricePath, ricePaint);
+    canvas.drawPath(ricePath, riceBorder);
+
+    // Balutan rumput laut (Nori) di bagian bawah
+    final noriPath = Path()
+      ..moveTo(w * 0.28, h * 0.60)
+      ..lineTo(w * 0.72, h * 0.60)
+      ..lineTo(w * 0.76, h * 0.88)
+      ..lineTo(w * 0.24, h * 0.88)
+      ..close();
+
+    final noriPaint = Paint()
+      ..color = const Color(0xFF1E2A22)
+      ..style = PaintingStyle.fill;
+    canvas.drawPath(noriPath, noriPaint);
+
+    // Aksen isian / wijen hangat di tengah atas
+    final accentPaint = Paint()
+      ..color = const Color(0xFFD95D39)
+      ..style = PaintingStyle.fill;
+    canvas.drawCircle(Offset(w * 0.5, h * 0.38), w * 0.06, accentPaint);
+  }
+
+  @override
+  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
